@@ -1,0 +1,38 @@
+[
+  {
+    "Id": 1,
+    "Titulo": "Comprar pan",
+    "Descripcion": "Ir a la tienda",
+    "Completada": true
+  },
+  {
+    "Id": 2,
+    "Titulo": "Hacer ejercicio (30 min)",
+    "Descripcion": "Cardio moderado",
+    "Completada": false
+  },
+  {
+    "Id": 4,
+    "Titulo": "Pagar servicios",
+    "Descripcion": "Antes del viernes",
+    "Completada": true
+  },
+  {
+    "Id": 5,
+    "Titulo": "Reparar",
+    "Descripcion": "Comprar herramientas",
+    "Completada": false
+  },
+  {
+    "Id": 6,
+    "Titulo": "Leer libros",
+    "Descripcion": "Leer novelas cl\u00E1sicas",
+    "Completada": true
+  },
+  {
+    "Id": 7,
+    "Titulo": "Acceder al banco",
+    "Descripcion": "Conseguir pr\u00E9stamo",
+    "Completada": false
+  }
+]
